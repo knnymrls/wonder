@@ -13,9 +13,10 @@ export function LandingHero() {
       <div className="flex w-full max-w-[684px] flex-col items-center gap-9">
         <div className="flex w-full flex-col items-center gap-2 text-center">
           <LandingHeadline />
-          <p className="max-w-[22rem] text-lg text-plum/80">
-            Tell us what you&rsquo;re curious about. Wonder writes you a
-            short lesson you actually want to finish.
+          <p className="max-w-[34rem] text-lg text-plum/80">
+            Tell us what you&rsquo;re curious about. Wonder writes
+            <br className="hidden sm:inline" /> you a short lesson you actually
+            want to finish.
           </p>
         </div>
         <LandingPrompt />

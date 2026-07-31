@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="June 25, 2026">
+    <LegalPage title="Privacy Policy" updated="July 30, 2026">
       <p>
         This Privacy Policy explains how Wonder (“Wonder,” “we,” “us”), a personalized
         learning service operated by independent developers (the “Service”), collects,

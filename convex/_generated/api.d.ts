@@ -22,6 +22,7 @@ import type * as http from "../http.js";
 import type * as interests from "../interests.js";
 import type * as model_analytics from "../model/analytics.js";
 import type * as model_articleValidators from "../model/articleValidators.js";
+import type * as model_streak from "../model/streak.js";
 import type * as model_users from "../model/users.js";
 import type * as previewSessions from "../previewSessions.js";
 import type * as pricing from "../pricing.js";
@@ -57,6 +58,7 @@ declare const fullApi: ApiFromModules<{
   interests: typeof interests;
   "model/analytics": typeof model_analytics;
   "model/articleValidators": typeof model_articleValidators;
+  "model/streak": typeof model_streak;
   "model/users": typeof model_users;
   previewSessions: typeof previewSessions;
   pricing: typeof pricing;

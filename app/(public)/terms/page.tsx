@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of Service" updated="June 25, 2026">
+    <LegalPage title="Terms of Service" updated="July 30, 2026">
       <p>
         These Terms of Service (“Terms”) are an agreement between you and Wonder
         (“Wonder,” “we,” “us”), a personalized learning service operated by independent
