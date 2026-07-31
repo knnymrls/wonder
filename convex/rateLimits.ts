@@ -15,7 +15,7 @@ const DAY = 24 * HOUR
 //     id-spoofing script can't run the bill past a known cap. Sized as a launch
 //     backstop; raise as real traffic grows.
 export const rateLimiter = new RateLimiter(components.rateLimiter, {
-  previewPerDevice: { kind: 'fixed window', rate: 5, period: DAY },
+  previewPerDevice: { kind: 'fixed window', rate: 50, period: DAY },
   // Shared pool for callers WITHOUT an anonymousId. Bounds the no-id population so
   // a missing/rotating id can't reach (and drain) the global ceiling and DoS real
   // users — they're capped here first. Raise once the client reliably sends an id.
