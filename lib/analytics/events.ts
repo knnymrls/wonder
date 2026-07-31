@@ -1,0 +1,25 @@
+export const analyticsEvents = [
+  'landing_viewed',
+  'prompt_started',
+  'prompt_submitted',
+  'preview_generation_started',
+  'preview_generation_completed',
+  'preview_generation_failed',
+  'preview_article_viewed',
+  'signup_started',
+  'signup_completed',
+  'checkout_started',
+  'subscription_started',
+  'daily_article_generated',
+  'email_sent',
+  'email_clicked',
+  'sms_sent',
+  'sms_clicked',
+  'article_opened',
+  'article_completed',
+  'feedback_submitted',
+  'profile_updated',
+  'subscription_cancelled',
+] as const
+
+export type AnalyticsEventName = (typeof analyticsEvents)[number]

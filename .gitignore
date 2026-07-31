@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.next
+.open-next
+.vercel
+.wrangler
+dist
+dist-ssr
+*.local
+.env
+.dev.vars
+tsconfig.tsbuildinfo
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# clerk configuration (can include secrets)
+/.clerk/
+
+# Local agent / skill tooling — regenerated per-checkout, not source.
+# Convex AI files: `npx convex ai-files install`. Claude skills + worktrees +
+# Playwright snapshots are local artifacts.
+/.agents/
+/.claude/skills/
+/.claude/worktrees/
+/.playwright-mcp/
+/AGENTS.md
+/CLAUDE.md
+/skills-lock.json

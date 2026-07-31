@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "Wonder",
+  "short_name": "Wonder",
+  "description": "Daily personalized learning product.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#f7f5ee",
+  "launch_handler": { "client_mode": "navigate-existing" },
+  "handle_links": "preferred"
+}

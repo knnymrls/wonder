@@ -1,0 +1,53 @@
+{
+  "name": "wonder",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "dev:convex": "convex dev",
+    "build": "next build",
+    "lint": "eslint .",
+    "preview": "npx @opennextjs/cloudflare build && npx wrangler dev",
+    "deploy": "npx @opennextjs/cloudflare build && npx wrangler deploy",
+    "deploy:prod": "NEXT_PUBLIC_CONVEX_URL=https://terrific-moose-325.convex.cloud NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_live_Y2xlcmsuanVzdHdvbmRlci5hcHAk NEXT_PUBLIC_VAPID_PUBLIC_KEY=BDhmJBIg2PW62i0Kw5slWSeJpxHJtJKp7JKhpwvzyCYNWyE1yt4wucm62uV5FxuNpOeYBaLgv4CFIaC-xixfVow NEXT_PUBLIC_POSTHOG_KEY=phc_rpsYxY2S8DWXx7JXGbMkoSG6V4yiNDhJDycJp4iwXbdL NEXT_PUBLIC_POSTHOG_HOST=https://us.posthog.com npm run deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.5.7",
+    "@convex-dev/rate-limiter": "^0.3.2",
+    "convex": "^1.41.0",
+    "next": "^16.2.9",
+    "openai": "^6.44.0",
+    "posthog-js": "^1.392.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "resend": "^6.14.0",
+    "stripe": "^22.2.3",
+    "twilio": "^6.0.2",
+    "web-push": "^3.6.7",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@clerk/testing": "^2.1.6",
+    "@eslint/js": "^10.0.1",
+    "@opennextjs/cloudflare": "^1.19.11",
+    "@tailwindcss/postcss": "^4.3.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/web-push": "^3.6.4",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.6.0",
+    "playwright": "^1.61.1",
+    "tailwindcss": "^4.3.1",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "wrangler": "^4.103.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.10",
+    "ws": "^8.21.0"
+  }
+}
